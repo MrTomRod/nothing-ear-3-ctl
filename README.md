@@ -1,10 +1,8 @@
 # Nothing Ear (3) Controller for GNOME (45–51)
 
-A native GNOME Shell Quick Settings extension and Python CLI for controlling **Nothing Ear (3)** (model `B173`) over Bluetooth RFCOMM.
+<img src="media/screenshot.png" alt="Nothing Ear (3) Controller in GNOME Quick Settings" align="right" width="260" />
 
-<p align="center">
-  <img src="media/screenshot.png" alt="Nothing Ear (3) Controller in GNOME Quick Settings" width="340" />
-</p>
+A native GNOME Shell Quick Settings extension and Python CLI for controlling **Nothing Ear (3)** (model `B173`) over Bluetooth RFCOMM.
 
 ## Features
 
@@ -17,6 +15,8 @@ A native GNOME Shell Quick Settings extension and Python CLI for controlling **N
 - **Ear (3) Features** — In-Ear Detection, Low Latency Mode, Auto-Transparency (Calls), Super Mic, Mic Mode (Natural / Voice Focus), Walkie-Talkie Mode
 - **Live BlueZ connection watcher** — refreshes automatically when your earbuds connect or disconnect
 - **GNOME 45 through 51 support** (`shell-version: ["45", "46", "47", "48", "49", "50", "51"]`)
+
+<br clear="right" />
 
 ## Installation
 
