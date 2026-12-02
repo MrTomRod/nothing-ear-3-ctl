@@ -2,6 +2,10 @@
 
 A native GNOME Shell Quick Settings extension and Python CLI for controlling **Nothing Ear (3)** (model `B173`) over Bluetooth RFCOMM.
 
+<p align="center">
+  <img src="media/screenshot.png" alt="Nothing Ear (3) Controller in GNOME Quick Settings" width="340" />
+</p>
+
 ## Features
 
 - **Auto-detection via BlueZ** — no need to hardcode MAC addresses (manual override available in Preferences), including after BLE-first re-pairing
