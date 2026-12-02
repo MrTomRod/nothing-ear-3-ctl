@@ -1,0 +1,9 @@
+{
+  "uuid": "nothing-ear-3-ctl@local",
+  "name": "Nothing Ear (3) Controller",
+  "description": "Control ANC, EQ, Spatial Audio, Bass Enhance, Super Mic, and monitor per-bud & case battery levels for Nothing Ear (3) directly from GNOME Quick Settings.",
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.nothing-ear-3-ctl",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "url": "https://github.com/MrTomRod/nothing-ear-3-ctl"
+}

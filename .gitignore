@@ -1,0 +1,6 @@
+/ear-web/
+/nothing-ear-controller/
+*.shell-extension.zip
+**/gschemas.compiled
+__pycache__/
+*.pyc

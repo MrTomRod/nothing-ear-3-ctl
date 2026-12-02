@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.nothing-ear-3-ctl" path="/org/gnome/shell/extensions/nothing-ear-3-ctl/">
+    <key name="device-address" type="s">
+      <default>''</default>
+      <summary>Bluetooth MAC address</summary>
+      <description>Optional Bluetooth MAC address of your Nothing Ear (3). Leave empty to auto-detect via BlueZ.</description>
+    </key>
+    <key name="rfcomm-channel" type="i">
+      <default>15</default>
+      <range min="0" max="30"/>
+      <summary>RFCOMM channel</summary>
+      <description>RFCOMM channel for fast direct connection (default 15). Set to 0 to always resolve dynamically via BlueZ SDP.</description>
+    </key>
+    <key name="show-panel-indicator" type="b">
+      <default>true</default>
+      <summary>Show top-bar indicator</summary>
+      <description>Display a headphones icon in the top bar while Nothing Ear (3) is connected.</description>
+    </key>
+    <key name="hide-when-disconnected" type="b">
+      <default>false</default>
+      <summary>Hide toggle when disconnected</summary>
+      <description>Hide the Quick Settings toggle when Nothing Ear (3) is not connected.</description>
+    </key>
+    <key name="poll-interval" type="i">
+      <default>60</default>
+      <range min="0" max="600"/>
+      <summary>Refresh interval (seconds)</summary>
+      <description>How often to poll battery and device status while connected. Set to 0 to refresh only when opening Quick Settings.</description>
+    </key>
+  </schema>
+</schemalist>
